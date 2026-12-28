@@ -67,7 +67,7 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-Open `sentiment_analysis.ipynb` in Jupyter Notebook and run the cells.
+Open `NLP Classification.ipynb` in Jupyter Notebook and run the cells.
 
 ## Future Improvements
 
