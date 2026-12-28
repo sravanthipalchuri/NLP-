@@ -45,10 +45,10 @@ This project uses Natural Language Processing (NLP) and Machine Learning to clas
 
 ## Model Evaluation
 
-- Accuracy: [Your result]
-- Precision: [Your result]
-- Recall: [Your result]
-- F1-score: [Your result]
+- Accuracy: 0.8559
+- Precision: 0.8571141882400161
+- Recall: 0.8542
+- F1-score: 0.8556546128418311
 
 ## Model Testing
 
